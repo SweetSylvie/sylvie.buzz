@@ -16,7 +16,7 @@
 <body>
 
     <nav class="topnav">
-        <a id="t-btn" href="./../#home">Home</a>
+        <a id="t-btn" href="./../">Home</a>
         <a id="t-btn" href="../downloads">Downloads</a>
         <a id="t-btn" href="../source">Source Code</a>
         <a id="t-btn" class="active" href="../me">Me</a>
@@ -32,11 +32,27 @@
 </div>
 
     <main>
+        <div class="overlay" id="overlay" style="display: none;">
+            <div class="acknowledge-desktop-text-div">
+                <p id="acknowledge-desktop-text">currently there is no version of the site yet for your screen dimensions, press "acknowledge" to continue to the desktop site (which may not fully work)</p>
+            </div>
+            <button onclick="acknowledgeDesktop()" id="acknowledge-desktop">acknowledge</button>
+        </div>
         <div class="me">
-        <section id="about">
-            <p id="who-title">Who am I?</p>
-            <p id="age">I am Sylvie, a 14 year old trans girl :3</p>
-        </section>
+            <div id="me-text">
+                <p id="who-title">Who am I?</p>
+                <p id="age">I am Sylvie, a 14 year old transgender girl :3</p>
+            </div>
+            <div id="flags-div">
+                <div id="english-div">
+                    <div id="british-flag-picture-div">
+                        <img id="british-flag-picture" src="/assets/flags_PNG14656.png" alt="british flag">
+                    </div>
+                </div>
+                <div id="dutch-div">
+                    <div id="dutch-flag-picture"></div>
+                </div>
+            </div>
         </div>
 
         <div class="more">
@@ -70,5 +86,6 @@
     </footer>
 
     <script src="me.js" defer></script>
+    <script src="/main.js" defer></script>
 </body>
 </html>
