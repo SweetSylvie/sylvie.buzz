@@ -15,25 +15,26 @@
 <body>
 
     <nav class="topnav">
-        <a id="t-btn" class="active" href="./../#home">Home</a>
+        <a id="t-btn" class="active" href="./../">Home</a>
         <a id="t-btn" href="downloads">Downloads</a>
         <a id="t-btn" href="source">Source Code</a>
         <a id="t-btn" href="me">Me</a>
         <a id="t-btn" href="../blogs">Blogs</a>
     </nav>
 
-<div id="center">
-    <header id="home">
-        <div class="title-center">
-        <h1 id="header">sylvie.buzz</h1>
-        </div>
-    </header>
-</div>
-
     <main>
+        <div id="center">
+            <header id="home">
+                <div class="title-center">
+                    <h1 id="header">sylvie.buzz</h1>
+                </div>
+            </header>
+        </div>
         <div class="overlay" id="overlay" style="display: none;">
-            <p>currently there is no version of the site yet for your screen dimensions, press "acknowledge" to continue to the desktop site (which may not fully work)</p>
-            <button onclick="acknowledgeDesktop()">acknowledge</button>
+            <div class="acknowledge-desktop-text-div">
+                <p id="acknowledge-desktop-text">currently there is no version of the site yet for your screen dimensions, press "acknowledge" to continue to the desktop site (which may not fully work)</p>
+            </div>
+            <button onclick="acknowledgeDesktop()" id="acknowledge-desktop">acknowledge</button>
         </div>
         <div class="center">
         </section id="links">
