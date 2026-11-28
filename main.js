@@ -1,3 +1,4 @@
+console.log("/main.js triggered")
 
 function getCookie(cname) {
   let name = cname + "=";
@@ -29,13 +30,15 @@ function hideStuff(className) {
 
 function acknowledgeDesktop() {
     hideStuff("overlay");
-    document.cookie = "acknowledgeDesktop=true"; 
+    document.cookie = "acknowledgeDesktop=true";
+    console.log("made acknowledge cookie, current cookies are: " + document.cookie)
 }
-
 // WORKS :D
 if(document.cookie == ""){
     console.log("cookie is not present")
     if (window.innerWidth * 1.4 < window.innerHeight || window.innerHeight < 700) {
         showStuff("overlay");
     }
+} else {
+  console.log("cookie is present, cookie is: " + document.cookie)
 }
