@@ -12,5 +12,4 @@ function daysBetween(one, another) {
 
 //document.getElementById("age").innerHTML = "15";
 
-document.getElementById("age").innerHTML = "I am Sylvie, a " + Math.floor(daysBetween(new Date(2012, 2, 1), new Date())/365.25) + " year old transgirl :3";
-
+document.getElementById("age").innerHTML = "I am Sylvie, a " + Math.floor(daysBetween(new Date(2012, 2, 1), new Date())/365.25) + " year old transgender girl :3";
