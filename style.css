@@ -6,8 +6,10 @@
 }
         
         html, body {
-            height: 100%;          /* full height */
-            margin: 0;             /* remove default margin */
+            height: 100%;
+            margin: 0;
+            padding-top: 24px;
+            cursor: url("/assets/aero-bright-neon-pink-normal.cur"), default;
         }
 
         body {
@@ -75,7 +77,12 @@
 /* code for navigation from w3schools */
 
 .topnav {
-  overflow: hidden;
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  box-sizing: border-box;
+  z-index: 1000;
   background-color: #7825a2;
 }
 
@@ -89,12 +96,10 @@
 }
 
 .topnav a:hover {
-  background-color: #c97bf0;
-  color: black;
+ /*nothing (yet)*/
 }
 
 .topnav a.active {
-  background-color: var(--primary-color);
   color: var(--primary-text-color);
 }
 
@@ -127,13 +132,107 @@
   border-radius: 1rem;
   }
 
+#t-btn:not(.active) {
+  display: inline-block;
+  vertical-align: middle;
+  -webkit-transform: perspective(1px) translateZ(0);
+  transform: perspective(1px) translateZ(0);
+  box-shadow: 0 0 1px rgba(0, 0, 0, 0);
+  position: relative;
+  overflow: hidden;
+}
+#t-btn:not(.active):before {
+  content: "";
+  position: absolute;
+  z-index: -1;
+  left: 51%;
+  right: 51%;
+  bottom: 0;
+  background: var(--primary-light-color);
+  height: 4px;
+  -webkit-transition-property: left, right;
+  transition-property: left, right;
+  -webkit-transition-duration: 0.2s;
+  transition-duration: 0.2s;
+  -webkit-transition-timing-function: ease-out;
+  transition-timing-function: ease-out;
+}
+#t-btn:not(.active):hover:before, #t-btn:focus:before, #t-btn:active:before {
+  left: 0;
+  right: 0;
+}
 
+#t-btn-hidden{
+  margin-left: auto;
+}
+
+.active {
+  background-color: transparent;
+  animation: fade-in-color 0.2s ease forwards;
+  animation-delay: 0.1s;
+}
+
+
+@keyframes fade-in-color {
+  from { background-color: transparent; }
+  to   { background-color: var(--primary-color); }
+}
+
+/* SCREEN DEMENSIONS NOTICE ---> */
+
+/* BUTTON --> */
+#acknowledge-desktop{
+  background-color: var(--primary-color);
+  color: var(--primary-text-color);
+  padding: 1rem;
+  border: solid;
+  border-radius: 4px;
+  border-color: #7825a2;
+  font-size: medium;
+  padding: .5rem;
+}
+#acknowledge-desktop:hover{
+  background-color: var(--primary-light-color);
+  color: #000000;
+  cursor: pointer;
+}
+#acknowledge-desktop:active{
+  color: #000000;
+  background-color: var(--primary-text-color);
+}
+/* <-- BUTTON */
+
+/* TEXT --> */
+#acknowledge-desktop-text{
+  color: var(--primary-bg-color);
+  font-weight: 600;
+  font-family: Helvetica;
+  font-size: 1rem;
+}
+/* DIV -> */
+.acknowledge-desktop-text-div{
+  width: 80%;
+  overflow: auto;
+}
+/* <- DIV*/
+
+/* <-- TEXT*/
+
+/* BACKGROUND --> */
   .overlay {
+    display: flex;
+    align-content: center;
+    padding: 2rem;
     position: fixed;
     width: 100%;
     height: 100%;
     left: 0;
     top: 0;
-    background: rgba(255, 36, 208, 0.712);
+    background: rgba(255, 36, 244, 0.836);
     z-index: 10;
+    backdrop-filter: blur(3px) grayscale(30%);
+    -webkit-backdrop-filter: blur(3px) grayscale(30%);
   }
+/* <-- BACKGROUND */
+
+/* <--- SCREEN DEMENSIONS NOTICE */
